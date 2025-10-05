@@ -1,0 +1,12 @@
+int ldr=A0, lightPin=9;
+void setup(){
+  pinMode(lightPin,OUTPUT);
+  Serial.begin(9600);
+}
+void loop(){
+  int val=analogRead(ldr);
+  Serial.println(val);
+  if(val<300) digitalWrite(lightPin,HIGH);
+  else digitalWrite(lightPin,LOW);
+  delay(1000);
+}
